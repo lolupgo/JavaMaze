@@ -2,7 +2,9 @@ package maze;
 
 import java.io.PrintStream;
 import java.util.List;
+//Git working
 
+//add - commit - push
 /** Replays maze generation, BFS and DFS traces in the terminal. */
 public final class MazeAnimator {
     private static final int ANSI_TERMINAL_FRAME_LIMIT = 700;

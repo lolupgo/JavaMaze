@@ -1,0 +1,4 @@
+out/
+*.class
+*.log
+saved mazes/*.txt
